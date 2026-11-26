@@ -1,0 +1,2 @@
+04ad396fb684306fcaa81855c780dd0deb5e7789ecb6b346534a62686b604af7  compoundkit.pyz
+32139b251204f90c46ec4d0155db509a319b7f507d1d3b9ef5e11b4b9cc67ad7  CompoundKit-source-v1.0.0.tar.gz
